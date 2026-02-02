@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Macatangay Sewing Services (MSS) | Custom Uniforms, Polo Shirts, Embroidery</title>
+  <meta name="description" content="Macatangay Sewing Services (MSS) offers made-to-order custom uniforms, polo shirts, jackets/hoodies, tote bags, and embroidery/DTF printing. Low minimum orders, bulk capacity. Based in San Jose del Monte, Bulacan." />
+  <meta name="keywords" content="custom uniforms Bulacan, polo shirts made to order, embroidery services, DTF printing, jackets hoodies, tote bags, Macatangay Sewing Services" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Macatangay Sewing Services (MSS)" />
+  <meta property="og:description" content="Custom uniforms & apparel with embroidery/DTF printing. Low minimum orders + bulk capacity. Bulacan, PH." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_PH" />
+
+  <!-- Basic styling (no build tools needed) -->
+  <style>
+    :root{
+      --bg:#0b1020;
+      --card:#101a33;
+      --muted:#a9b5d1;
+      --text:#eef2ff;
+      --brand:#4f8cff;
+      --brand2:#22c55e;
+      --line:rgba(255,255,255,.12);
+      --shadow:0 12px 30px rgba(0,0,0,.35);
+      --radius:18px;
+      --max:1100px;
+      --pad:20px;
+      font-synthesis-weight:none;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--text);
+      background:
+        radial-gradient(1200px 600px at 15% 10%, rgba(79,140,255,.25), transparent 60%),
+        radial-gradient(900px 500px at 85% 0%, rgba(34,197,94,.18), transparent 55%),
+        linear-gradient(180deg, #070a14 0%, var(--bg) 45%, #070a14 100%);
+      line-height:1.55;
+    }
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width:var(--max); margin:0 auto; padding:0 var(--pad)}
+
+    /* Top bar */
+    header{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(10px);
+      background: rgba(7,10,20,.65);
+      border-bottom:1px solid var(--line);
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 0;
+      gap:14px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px;
+      font-weight:700;
+      letter-spacing:.2px;
+    }
+    .logo{
+      width:38px; height:38px; border-radius:12px;
+      background: linear-gradient(135deg, var(--brand), #9b5cff);
+      display:grid; place-items:center;
+      box-shadow: var(--shadow);
+      border:1px solid rgba(255,255,255,.18);
+      flex:0 0 auto;
+    }
+    .logo span{font-weight:900}
+    .links{display:flex; gap:16px; flex-wrap:wrap; justify-content:flex-end}
+    .links a{
+      padding:8px 10px;
+      border-radius:12px;
+      color:var(--muted);
+    }
+    .links a:hover{background:rgba(255,255,255,.06); color:var(--text)}
+
+    /* Hero */
+    .hero{padding:54px 0 30px}
+    .heroGrid{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:22px;
+      align-items:stretch;
+    }
+    .pill{
+      display:inline-flex; gap:8px; align-items:center;
+      padding:8px 12px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.05);
+      color:var(--muted);
+      width:fit-content;
+      font-size:14px;
+    }
+    .pill b{color:var(--text)}
+    h1{
+      margin:14px 0 12px;
+      font-size: clamp(30px, 4.2vw, 48px);
+      line-height:1.1;
+      letter-spacing:-.6px;
+    }
+    .sub{
+      color:var(--muted);
+      font-size: clamp(15px, 1.4vw, 18px);
+      margin:0 0 18px;
+      max-width:60ch;
+    }
+    .ctaRow{display:flex; gap:12px; flex-wrap:wrap; align-items:center}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      padding:12px 16px;
+      border-radius:14px;
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.06);
+      color:var(--text);
+      font-weight:600;
+      gap:10px;
+      box-shadow:none;
+      transition: transform .12s ease, background .12s ease;
+    }
+    .btn:hover{background:rgba(255,255,255,.1); transform: translateY(-1px)}
+    .btn.primary{
+      background: linear-gradient(135deg, var(--brand), #9b5cff);
+      border-color: rgba(255,255,255,.22);
+      box-shadow: var(--shadow);
+    }
+    .btn.primary:hover{transform: translateY(-2px)}
+    .note{color:var(--muted); font-size:13px; margin-top:10px}
+
+    .heroCard{
+      border:1px solid var(--line);
+      background: rgba(16,26,51,.7);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding:18px;
+      display:flex;
+      flex-direction:column;
+      gap:14px;
+    }
+    .statGrid{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+    .stat{
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      border-radius: 16px;
+      padding:12px;
+    }
+    .stat .k{color:var(--muted); font-size:12px}
+    .stat .v{font-weight:800; font-size:18px; margin-top:2px}
+    .list{margin:0; padding-left:18px; color:var(--muted)}
+
+    /* Sections */
+    section{padding:34px 0}
+    .sectionTitle{display:flex; align-items:flex-end; justify-content:space-between; gap:14px; margin-bottom:14px}
+    h2{margin:0; font-size:24px; letter-spacing:-.3px}
+    .sectionHint{color:var(--muted); font-size:14px; max-width:62ch}
+
+    .cards{display:grid; grid-template-columns: repeat(12, 1fr); gap:14px}
+    .card{
+      grid-column: span 6;
+      border:1px solid var(--line);
+      background: rgba(16,26,51,.55);
+      border-radius: var(--radius);
+      padding:16px;
+      box-shadow: var(--shadow);
+    }
+    .card h3{margin:0 0 6px; font-size:18px}
+    .card p{margin:0; color:var(--muted)}
+    .price{margin-top:10px; display:flex; justify-content:space-between; align-items:center; gap:10px}
+    .tag{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:6px 10px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.05);
+      color:var(--muted);
+      font-size:12px;
+      width:fit-content;
+    }
+    .from{font-weight:800}
+
+    .grid3 .card{grid-column: span 4}
+
+    /* FAQ */
+    details{
+      border:1px solid var(--line);
+      background: rgba(16,26,51,.45);
+      border-radius: var(--radius);
+      padding:14px 16px;
+    }
+    details summary{cursor:pointer; font-weight:700}
+    details p{margin:10px 0 0; color:var(--muted)}
+    .faq{display:grid; gap:12px}
+
+    /* Footer */
+    footer{
+      padding:26px 0 44px;
+      border-top:1px solid var(--line);
+      color:var(--muted);
+    }
+    .footGrid{display:grid; grid-template-columns: 1.1fr .9fr; gap:18px}
+    .contactBox{
+      border:1px solid var(--line);
+      background: rgba(16,26,51,.55);
+      border-radius: var(--radius);
+      padding:16px;
+      box-shadow: var(--shadow);
+    }
+    .contactBox a{color:var(--text); text-decoration:underline; text-underline-offset:4px}
+
+    /* Responsive */
+    @media (max-width: 900px){
+      .heroGrid{grid-template-columns:1fr;}
+      .card{grid-column: span 12;}
+      .grid3 .card{grid-column: span 12;}
+      .footGrid{grid-template-columns:1fr;}
+      .links{display:none}
+    }
+  </style>
+
+  <!-- Local Business Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Macatangay Sewing Services",
+    "alternateName": "MSS",
+    "description": "Made-to-order custom uniforms, polo shirts, jackets/hoodies, tote bags, and embroidery/DTF printing. Low minimum orders, bulk capacity.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Blk 5 Lot 26 Kawayan Street, Brgy. Poblacion I",
+      "addressLocality": "San Jose del Monte",
+      "addressRegion": "Bulacan",
+      "addressCountry": "PH"
+    },
+    "telephone": "+63-936-504-7334",
+    "email": "macatangaysewingservices@gmail.com",
+    "areaServed": "Philippines",
+    "sameAs": [
+      "https://www.facebook.com/"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <header>
+    <div class="wrap">
+      <div class="nav">
+        <a class="brand" href="#top" aria-label="MSS Home">
+          <div class="logo" aria-hidden="true"><span>M</span></div>
+          <div>
+            <div>Macatangay Sewing Services</div>
+            <div style="color:var(--muted); font-size:12px; font-weight:600; margin-top:2px">Custom Uniforms • Embroidery • DTF Printing</div>
+          </div>
+        </a>
+        <nav class="links" aria-label="Primary">
+          <a href="#services">Services</a>
+          <a href="#process">How it works</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="wrap">
+      <section class="hero">
+        <div class="heroGrid">
+          <div>
+            <div class="pill">📍 Based in <b>San Jose del Monte, Bulacan</b> • 🇵🇭 Serving PH clients</div>
+            <h1>Made-to-order uniforms & apparel—
+              <span style="background:linear-gradient(135deg, var(--brand), #9b5cff); -webkit-background-clip:text; background-clip:text; color:transparent">low minimum</span>
+              with bulk capacity.</h1>
+            <p class="sub">
+              We produce custom polo shirts, company uniforms, jackets/hoodies, tote bags, and offer embroidery/DTF printing. We’ll help you choose the right fabric, finalize specs, and deliver on schedule.
+            </p>
+
+            <div class="ctaRow">
+              <a class="btn primary" href="#contact">Get a quotation</a>
+              <a class="btn" href="#services">View starting prices</a>
+              <a class="btn" href="mailto:macatangaysewingservices@gmail.com?subject=Quotation%20Request%20-%20Macatangay%20Sewing%20Services&body=Hi%20MSS%2C%0A%0AI%27d%20like%20to%20request%20a%20quotation.%0A%0AProduct%3A%20%0AQuantity%3A%20%0ASizes%3A%20%0ACustomization%20(Embroidery%2FDTF)%3A%20%0ATarget%20date%3A%20%0ADelivery%20location%3A%20%0A%0AThank%20you!" aria-label="Email MSS">Email us</a>
+            </div>
+            <div class="note">
+              All listed prices are starting prices only. Final pricing depends on quantity, fabric, and customization such as embroidery or DTF printing. Always request complete details before providing a final quotation.
+            </div>
+          </div>
+
+          <aside class="heroCard" aria-label="Quick highlights">
+            <div class="statGrid">
+              <div class="stat">
+                <div class="k">Starting price</div>
+                <div class="v">Polo shirts</div>
+                <div class="k"><span class="from">₱250</span> / piece</div>
+              </div>
+              <div class="stat">
+                <div class="k">Starting price</div>
+                <div class="v">Tote bags</div>
+                <div class="k"><span class="from">₱100</span> / piece</div>
+              </div>
+              <div class="stat">
+                <div class="k">Customization</div>
+                <div class="v">Embroidery</div>
+                <div class="k">From <span class="from">₱20</span></div>
+              </div>
+              <div class="stat">
+                <div class="k">Best for</div>
+                <div class="v">Small teams</div>
+                <div class="k">Low minimum orders</div>
+              </div>
+            </div>
+
+            <div style="border-top:1px solid var(--line); padding-top:12px">
+              <div style="font-weight:800; margin-bottom:8px">What we’ll ask to quote accurately:</div>
+              <ul class="list">
+                <li>Product type + reference photo (if any)</li>
+                <li>Quantity + size breakdown</li>
+                <li>Fabric preference</li>
+                <li>Logo/design + placement (embroidery/DTF)</li>
+                <li>Target date + delivery location</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="services">
+        <div class="sectionTitle">
+          <h2>Services & starting prices</h2>
+          <div class="sectionHint">Choose a service below. We’ll confirm details and send an official quotation.</div>
+        </div>
+
+        <div class="cards">
+          <div class="card">
+            <h3>Custom Polo Shirts (Made to Order)</h3>
+            <p>Custom polo shirts available in different fabrics and colors. Final price depends on quantity, fabric choice, and add-ons such as embroidery or DTF printing.</p>
+            <div class="price">
+              <span class="tag">👕 Made to order</span>
+              <span class="from">Starting at ₱250 / piece</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Company Uniforms</h3>
+            <p>Made-to-order uniforms based on your design and requirements. Price varies depending on fabric and customization.</p>
+            <div class="price">
+              <span class="tag">👔 Corporate & teams</span>
+              <span class="from">Starting at ₱450 / piece</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Jackets / Hoodies</h3>
+            <p>Different styles available (zipper, pullover, varsity, windbreaker, etc.). We can match a reference photo and recommend fabric options.</p>
+            <div class="price">
+              <span class="tag">🧥 Multiple styles</span>
+              <span class="from">Quote upon request</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Tote Bags</h3>
+            <p>Custom tote bags for events, giveaways, and company use. Material and customization options available.</p>
+            <div class="price">
+              <span class="tag">👜 Events & giveaways</span>
+              <span class="from">Starting at ₱100 / piece</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cards" style="margin-top:14px">
+          <div class="card" style="grid-column: span 12;">
+            <h3>Embroidery Services</h3>
+            <p>Embroidery services for logos, names, and designs. Pricing depends on size, stitch count, and complexity.</p>
+            <div class="price">
+              <span class="tag">🧵 Clean & durable</span>
+              <span class="from">Starting at ₱20</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="process">
+        <div class="sectionTitle">
+          <h2>How it works</h2>
+          <div class="sectionHint">A clear process so you know what to expect—fast, organized, and transparent.</div>
+        </div>
+
+        <div class="cards grid3">
+          <div class="card">
+            <h3>1) Send details</h3>
+            <p>Message us your product, quantity, sizes, logo/design, target date, and delivery location.</p>
+          </div>
+          <div class="card">
+            <h3>2) Quotation & confirmation</h3>
+            <p>We provide an official quotation based on fabric and customization options. Once confirmed, we schedule production.</p>
+          </div>
+          <div class="card">
+            <h3>3) Production & delivery</h3>
+            <p>We produce your order with quality checks, then coordinate delivery/pickup.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq">
+        <div class="sectionTitle">
+          <h2>FAQ</h2>
+          <div class="sectionHint">Quick answers to common questions we receive on Messenger.</div>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>What if I only have a photo and I don’t know the product name?</summary>
+            <p>No problem—send the photo. We can identify the style and recommend fabric options. We’ll just need quantity, sizes, customization, target date, and delivery location to quote accurately.</p>
+          </details>
+          <details>
+            <summary>Are your prices fixed?</summary>
+            <p>Starting prices are listed on this site. Final pricing depends on quantity, fabric, and customization (embroidery/DTF printing). We always request complete details before providing a final quotation.</p>
+          </details>
+          <details>
+            <summary>Can you do rush orders?</summary>
+            <p>Rush orders may be possible depending on quantity and production schedule. Send your target date and quantity so we can check availability.</p>
+          </details>
+          <details>
+            <summary>What details do you need for an accurate quotation?</summary>
+            <p>Product type, quantity, size breakdown, fabric preference, logo/design + placement, target date, and delivery location.</p>
+          </details>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="sectionTitle">
+          <h2>Contact</h2>
+          <div class="sectionHint">Send your details and we’ll reply with the next steps and an official quotation.</div>
+        </div>
+
+        <div class="cards">
+          <div class="card" style="grid-column: span 12;">
+            <h3>Message format (copy-paste)</h3>
+            <p style="margin-top:8px; color:var(--muted)">You can send this in Messenger or email:</p>
+            <pre style="white-space:pre-wrap; background:rgba(255,255,255,.05); border:1px solid var(--line); padding:14px; border-radius:16px; overflow:auto; color:var(--text)">Hi MSS! I’d like to request a quotation.
+
+Product:
+Quantity:
+Sizes:
+Fabric (if any):
+Customization: (Embroidery / DTF / None)
+Logo/Design file or reference:
+Target date:
+Delivery location:</pre>
+
+            <div class="ctaRow" style="margin-top:12px">
+              <a class="btn primary" href="mailto:macatangaysewingservices@gmail.com?subject=Quotation%20Request%20-%20MSS&body=Hi%20MSS!%20I%E2%80%99d%20like%20to%20request%20a%20quotation.%0A%0AProduct%3A%0AQuantity%3A%0ASizes%3A%0AFabric%20(if%20any)%3A%0ACustomization%20(Embroidery%20%2F%20DTF%20%2F%20None)%3A%0ALogo%2FDesign%20file%20or%20reference%3A%0ATarget%20date%3A%0ADelivery%20location%3A%0A%0AThank%20you!">Email quotation request</a>
+              <a class="btn" href="tel:+639365047334">Call: 0936-504-7334</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="cards" style="margin-top:14px">
+          <div class="contactBox" style="grid-column: span 12;">
+            <div style="font-weight:900; font-size:16px">Macatangay Sewing Services</div>
+            <div style="margin-top:6px">📍 Blk 5 Lot 26 Kawayan Street, Brgy. Poblacion I, San Jose del Monte, Bulacan</div>
+            <div style="margin-top:6px">📞 <a href="tel:+639365047334">0936-504-7334</a></div>
+            <div style="margin-top:6px">✉️ <a href="mailto:macatangaysewingservices@gmail.com">macatangaysewingservices@gmail.com</a></div>
+            <div style="margin-top:10px; font-size:13px; color:var(--muted)">Tip: Add your Facebook Page link here once you have it ready (portfolio & reviews).</div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footGrid">
+        <div>
+          <div style="font-weight:900; color:var(--text)">Macatangay Sewing Services (MSS)</div>
+          <div style="margin-top:8px">Custom uniforms, made-to-order apparel, embroidery & DTF printing.</div>
+          <div style="margin-top:10px; font-size:13px">© <span id="y"></span> MSS. All rights reserved.</div>
+        </div>
+        <div>
+          <div style="font-weight:800; color:var(--text)">Quick links</div>
+          <div style="margin-top:10px; display:flex; gap:10px; flex-wrap:wrap">
+            <a class="tag" href="#services">Services</a>
+            <a class="tag" href="#process">How it works</a>
+            <a class="tag" href="#faq">FAQ</a>
+            <a class="tag" href="#contact">Contact</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
